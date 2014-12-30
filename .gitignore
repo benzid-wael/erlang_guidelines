@@ -12,3 +12,5 @@ log*/
 
 # Ignore elvis escript
 elvis
+config.bat
+node_modules
