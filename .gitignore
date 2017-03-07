@@ -1,3 +1,4 @@
+xrefr
 *.d
 .eunit
 .rebar
@@ -12,3 +13,5 @@ log*/
 
 # Ignore elvis escript
 elvis
+config.bat
+node_modules
